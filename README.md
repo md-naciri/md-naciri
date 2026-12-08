@@ -5,7 +5,7 @@ Software engineer based in Morocco. I spent the last two years at Cegedim e-busi
 The EDI work made me care about the parts that usually break in production: validation rules, mapping between formats (EDIFACT, XML, UBL, IDoc), and tracing why a flow failed. I also like writing small tools when a task gets repetitive, and lately a lot of what I build involves LLMs: agents, RAG, MCP.
 
 - Oracle Certified Professional, Java SE 17
-- Master's in Software Engineering, Big Data & Cloud Computing (ENSET Mohammedia)
+- Master's in Software Engineering, Big Data & Cloud Computing
 - Solid basics in SAP ABAP (ABAP Cloud, RAP), still going deeper
 - Open to backend, integration, data and AI roles
 
